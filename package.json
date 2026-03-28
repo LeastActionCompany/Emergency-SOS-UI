@@ -1,0 +1,23 @@
+{
+  "name": "emergency-sos-ui",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LeastActionCompany/Emergency-SOS-UI.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/LeastActionCompany/Emergency-SOS-UI/issues"
+  },
+  "homepage": "https://github.com/LeastActionCompany/Emergency-SOS-UI#readme",
+  "description": "",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
