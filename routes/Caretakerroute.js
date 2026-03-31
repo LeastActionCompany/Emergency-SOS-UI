@@ -1,50 +1,42 @@
 import express from "express";
-
-const router = express.Router();
-
 import {
   addBeneficiary,
   uploadDocuments,
   updateBeneficiary,
-  getMyBeneficiaries,createCaretaker
+  getMyBeneficiaries,
+  createCaretaker,
 } from "../controllers/caretakerController.js";
-
 import authMiddleware from "../middleware/auth.js";
 import upload from "../middleware/multer.js";
 
-router.post(
-  "/",
-  createCaretaker
-);
+const router = express.Router();
 
-// ➕ Add Beneficiary
+router.post("/", createCaretaker);
+
 router.post(
   "/beneficiary",
   authMiddleware,
   upload.single("photo"),
-  addBeneficiary
+  addBeneficiary,
 );
 
-// 📄 Upload Documents
 router.post(
   "/documents",
   authMiddleware,
   upload.single("file"),
-  uploadDocuments
+  uploadDocuments,
 );
 
-// 🔄 Update Beneficiary
 router.put(
   "/beneficiary/:id",
   authMiddleware,
-  updateBeneficiary
+  updateBeneficiary,
 );
 
-// 📋 Get NGO Beneficiaries
 router.get(
   "/beneficiary",
   authMiddleware,
-  getMyBeneficiaries
+  getMyBeneficiaries,
 );
 
 export default router;

@@ -1,0 +1,38 @@
+export const Role = {
+  SUPER_ADMIN: "SUPER_ADMIN",
+  ADMIN: "ADMIN",
+  DONOR: "DONOR",
+  NGO: "NGO",
+  CARETAKER: "CARETAKER",
+  SPECIAL_CHILD_GUARDIAN: "SPECIAL_CHILD_GUARDIAN",
+  DELIVERY_AGENT: "DELIVERY_AGENT",
+};
+
+export const BeneficiaryStatus = {
+  DRAFT: "DRAFT",
+  ACTIVE: "ACTIVE",
+  PAUSED: "PAUSED",
+  COMPLETED: "COMPLETED",
+  REJECTED: "REJECTED",
+};
+
+export const DonationType = {
+  ONE_TIME: "ONE_TIME",
+  RECURRING: "RECURRING",
+};
+
+export const PaymentStatus = {
+  PENDING: "PENDING",
+  COMPLETED: "COMPLETED",
+  FAILED: "FAILED",
+  REFUNDED: "REFUNDED",
+};
+
+export const DeliveryStatus = {
+  PENDING: "PENDING",
+  PACKING: "PACKING",
+  DISPATCHED: "DISPATCHED",
+  OUT_FOR_DELIVERY: "OUT_FOR_DELIVERY",
+  DELIVERED: "DELIVERED",
+  CANCELLED: "CANCELLED",
+};

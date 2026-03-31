@@ -1,17 +1,1 @@
-import mongoose from "mongoose";
-
-const beneficiarySchema = new mongoose.Schema({
-  name: String,
-  age: Number,
-  medicalCondition: String,
-  diapersPerMonth: Number,
-  photo: String,
-  createdBy: {
-    type: mongoose.Schema.Types.ObjectId,
-    ref: "Caretaker"
-  }
-});
-
-const Beneficiary = mongoose.model("Beneficiary", beneficiarySchema);
-
-export default Beneficiary; // ✅ IMPORTANT
+export { Beneficiary as default } from "../src/models/index.js";

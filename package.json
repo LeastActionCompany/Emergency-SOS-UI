@@ -1,11 +1,13 @@
 {
-  "name": "emergency-sos-ui",
+  "name": "ngo-la-backend",
   "version": "1.0.0",
   "main": "index.js",
   "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "nodemon index.js"
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "test:api": "node scripts/api-smoke-test.mjs",
+    "test": "echo \"No tests configured\""
   },
   "repository": {
     "type": "git",
@@ -18,13 +20,19 @@
     "url": "https://github.com/LeastActionCompany/Emergency-SOS-UI/issues"
   },
   "homepage": "https://github.com/LeastActionCompany/Emergency-SOS-UI#readme",
-  "description": "",
+  "description": "Guardian Diaper NGO backend built with Express and MongoDB",
   "dependencies": {
+    "bcrypt": "^6.0.0",
     "cors": "^2.8.6",
     "dotenv": "^17.3.1",
     "express": "^5.2.1",
+    "google-auth-library": "^9.15.1",
+    "jsonwebtoken": "^9.0.3",
     "mongoose": "^9.3.3",
+    "nodemailer": "^7.0.3",
     "morgan": "^1.10.1",
-    "multer": "^2.1.1"
+    "multer": "^2.1.1",
+    "razorpay": "^2.9.6",
+    "swagger-ui-express": "^5.0.1"
   }
 }

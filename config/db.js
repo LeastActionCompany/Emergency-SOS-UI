@@ -1,18 +1,12 @@
-import mongoose from "mongoose";
+import { connectDatabase } from "../src/config/database.js";
+import { getEnv } from "../src/config/env.js";
 
-const connectDB = async () => {
-  try {
-    if (!process.env.MONGO_URI) {
-      throw new Error("MONGO_URI is missing in .env ❌");
-    }
+export default async function connectDB() {
+  const { mongoUri } = getEnv();
 
-    await mongoose.connect(process.env.MONGO_URI);
-
-    console.log("MongoDB Connected ✅");
-  } catch (error) {
-    console.error(error.message);
-    process.exit(1);
+  if (!mongoUri) {
+    throw new Error("Mongo connection string is missing in .env");
   }
-};
 
-export default connectDB;
+  await connectDatabase(mongoUri);
+}
